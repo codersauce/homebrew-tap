@@ -1,20 +1,20 @@
 class Red < Formula
   desc "Modern, modal text editor built in Rust"
   homepage "https://github.com/codersauce/red"
-  version "0.16.1"
+  version "0.16.2"
   license "MIT"
 
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/codersauce/red/releases/download/v0.16.1/red-aarch64-apple-darwin.tar.gz"
-      sha256 "feec90026eb65ee37c00aa9b2789836f48caf492167f573038cb9d97bb2baefd"
+      url "https://github.com/codersauce/red/releases/download/v0.16.2/red-aarch64-apple-darwin.tar.gz"
+      sha256 "7f401624542cba064441562fce980a60138e658ca446bd3b62f4f8039755eb73"
     else
-      url "https://github.com/codersauce/red/releases/download/v0.16.1/red-x86_64-apple-darwin.tar.gz"
-      sha256 "2a91f640a402e6f3e22071954f6e0302b6fbcf9a605cecfeda141354ebcf5591"
+      url "https://github.com/codersauce/red/releases/download/v0.16.2/red-x86_64-apple-darwin.tar.gz"
+      sha256 "55be7fa794a20d5b6937be4bc7fc42e7c297f4684bb4f48c962f939e317d8f11"
     end
   elsif OS.linux?
-    url "https://github.com/codersauce/red/releases/download/v0.16.1/red-x86_64-unknown-linux-gnu.tar.gz"
-    sha256 "7759a246dc41f2629c8157d000777193584d3b2431a2e9df01c57db8b95bf0e1"
+    url "https://github.com/codersauce/red/releases/download/v0.16.2/red-x86_64-unknown-linux-gnu.tar.gz"
+    sha256 "9eb82b03ffb01ed031d024668f6bc02376b1b46eb8aa1e2dcf976cace1fb3bf2"
   end
 
   def install
